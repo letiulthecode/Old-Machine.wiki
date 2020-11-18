@@ -1,6 +1,7 @@
 First we need know the paramters
 
 if : Start an function, example : if someone says "Hi" then repond "hello"
+
 then: final string to start the function, need be with "if" no matter what
 
 Now lets start coding!
