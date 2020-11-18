@@ -4,4 +4,4 @@ In this you will learn how the package works!
 
 # Beginners
 
-[Making a new command](https://github.com/letiulthecode/Cyber.11-Source-Code.wiki.git)
+|[Making a new command](https://github.com/letiulthecode/Cyber.11-Source-Code.wiki.git)
