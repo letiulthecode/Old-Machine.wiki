@@ -10,8 +10,8 @@ local client = discordia.Client() --Gets the client
 client:on('messageCreate', function(message) --if someone send a message then we connect a function and create an var called "message"
    if message.author.bot then return end --make the  bot dont execute your own commands
 
-   if message.content:lower():sub(1, #'happytest') '>happytest' then --"lower():sub(1, #'happytest')" bassicaly we give one more additional string, to we can mention a person--
-      local mentioned = message.mentionedUsers --mentione users on the message
+   if message.content:lower():sub(1, #'happytest') '>happytest' then --"lower():sub(1, #'happytest')" bassicaly we give one more string, to we can mention a person--
+      local mentioned = message.mentionedUsers --mentioned users on the message
 	   if #mentioned == 1 then --if have one mention on the message
 	      message:reply("<@!"..mentioned[1][1].."> is "..math.random(1, 100).."%  happy!")--we ping the mentioned user and random the numbers in 1-100
 		elseif #mentioned == 0 then --if we dont  have someone mentioned
